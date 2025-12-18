@@ -1,0 +1,6 @@
+base\BaseTest.class
+utils\ExcelUtil2.class
+pageobjects\demoqaPage.class
+pageobjects\LoginPage.class
+utils\ConfigReader.class
+utils\ExcelUtil.class

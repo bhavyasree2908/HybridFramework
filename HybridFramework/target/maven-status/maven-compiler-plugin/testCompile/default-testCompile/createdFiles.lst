@@ -1,0 +1,3 @@
+tests\demoqaFormTest.class
+tests\HeadlessTest.class
+tests\SauceLabsLoginTest.class
